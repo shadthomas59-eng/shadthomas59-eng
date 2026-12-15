@@ -6,7 +6,7 @@
 
 # Hi there, I'm Your Name
 
-**Your Name**
+**Shad Thomas**
 
 *ITSA Student*
 
